@@ -1,0 +1,1 @@
+"C:\Program Files\MySQL\MySQL Server 8.0\bin\mysqldump.exe" -u root Root@2026 -h localhost sql_invoicing > C:\backup\daily.sql
